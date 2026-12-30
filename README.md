@@ -1,5 +1,7 @@
 # lighting-hucode
 
+[Training script](train.py) · [Model code](model)
+
 ## Usage
 
 modify config in `train.py`
